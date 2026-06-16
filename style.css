@@ -1,0 +1,117 @@
+  .card {
+            width: 300px;
+            padding: 20px;
+            margin: 50px auto;
+            border: 2px solid black;
+            text-align: center;
+            border-radius: 30px;
+            background-color: #00fffb;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        #text {
+            margin-top: 15px;
+            font-size: 20px;
+        }
+
+
+
+
+
+
+
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            font-family: sans-serif;
+        }
+
+        /* --- .card Styling (Aapka original structure maintain kiya hai) --- */
+        .card {
+            width: 300px;
+            padding: 20px;
+            margin: 50px auto;
+            border: 2px solid black;
+            text-align: center;
+            border-radius: 30px;
+            background-color: #00fffb;
+            
+            /* Extra Design Touches (Animation & Shadow) */
+            box-shadow: 0 10px 20px rgba(0, 255, 251, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Card par bhi thoda sa hover effect add kiya */
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 255, 251, 0.6);
+        }
+
+        /* --- button Styling (Aapki original class) --- */
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+            
+            /* Original Properties ke saath Extra Styles */
+            background-color: white;
+            border: 2px solid black;
+            font-weight: bold;
+            color: black;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Bouncy effect */
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        /* Hover Animation (Rang badalna aur size badhna) */
+        button:hover {
+            background-color: black;
+            color: #00fffb; /* Text color card ke color se match kar raha hai */
+            transform: scale(1.1); /* Button thoda bada ho jayega */
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Click Animation (Dabane ka effect) */
+        button:active {
+            transform: scale(0.95); /* Click karte hi chhota ho jayega */
+        }
+
+        /* --- #text Styling (Aapki original ID) --- */
+        #text {
+            margin-top: 15px;
+            font-size: 20px;
+            
+            /* Extra Styles */
+            font-weight: bold;
+            color: #333;
+            min-height: 30px; /* Text change hone par layout na toote */
+            transition: opacity 0.3s ease;
+        }
+
+        /* Text update hone par fade-in effect ke liye class */
+        .fade-in {
+            animation: fadeInText 0.5s forwards;
+        }
+
+        @keyframes fadeInText {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+
+  
+     
+ 
